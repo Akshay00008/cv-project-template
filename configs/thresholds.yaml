@@ -1,0 +1,7 @@
+# Pass/fail bar, agreed in Phase 1. Keep only the rows for your task.
+map_50: {min: 0.75}                # detection
+map_50_95: {min: 0.50}             # detection
+miou: {min: 0.75}                  # segmentation
+top1: {min: 0.90}                  # classification, high stakes
+per_class_f1: {min: 0.70}
+latency_p99_ms: {max: 200}         # replace with the TRD value
